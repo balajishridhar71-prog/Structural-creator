@@ -11,10 +11,12 @@ const __dirname = path.dirname(__filename);
 const PORT = Number(process.env.PORT || 3000);
 const isProduction = process.env.NODE_ENV === 'production';
 
-const ai = new GoogleGenAI({
-  apiKey: process.env.GEMINI_API_KEY,
-  httpOptions: { headers: { 'User-Agent': 'aistudio-build' } },
-});
+function getAiClient(): GoogleGenAI {
+  return new GoogleGenAI({
+    apiKey: process.env.GEMINI_API_KEY,
+    httpOptions: { headers: { 'User-Agent': 'aistudio-build' } },
+  });
+}
 
 const CURRICULUM_SYSTEM_INSTRUCTION = `You are a Lead Structural Engineering Educator guiding civil engineering students through a four-semester curriculum flow:
 
@@ -51,6 +53,7 @@ interface ChatTurn {
 }
 
 async function callGeminiWithRetry(promptText: string): Promise<string> {
+  const ai = getAiClient();
   let lastError: unknown;
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
