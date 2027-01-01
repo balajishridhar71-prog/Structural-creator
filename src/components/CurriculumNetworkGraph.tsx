@@ -26,15 +26,15 @@ interface ProjectedNode {
 }
 
 const NODE_PALETTE: Record<CourseCode, { bg: string; glow: string; dark: string }> = {
-  CE25301: { bg: '#00A6FB', glow: '#38BDF8', dark: '#0369A1' },
-  CE25401: { bg: '#00C2B8', glow: '#2DD4BF', dark: '#0F766E' },
-  CE3502: { bg: '#6366F1', glow: '#818CF8', dark: '#3730A3' },
-  CE3602: { bg: '#D946EF', glow: '#E879F9', dark: '#86198F' },
-  CE25404: { bg: '#10B981', glow: '#34D399', dark: '#047857' },
-  CE3601: { bg: '#FF6B1A', glow: '#FB923C', dark: '#9A3412' },
+  CE25301: { bg: '#2563EB', glow: '#60A5FA', dark: '#1E3A8A' },
+  CE25401: { bg: '#0D9488', glow: '#2DD4BF', dark: '#115E59' },
+  CE3502: { bg: '#DB2777', glow: '#F472B6', dark: '#9D174D' },
+  CE3602: { bg: '#9333EA', glow: '#C084FC', dark: '#6B21A8' },
+  CE25404: { bg: '#059669', glow: '#34D399', dark: '#065F46' },
+  CE3601: { bg: '#EA580C', glow: '#FB923C', dark: '#9A3412' },
 };
 
-const STAGE_COLORS = ['#00A6FB', '#00C2B8', '#A855F7', '#10B981'];
+const STAGE_COLORS = ['#2563EB', '#0D9488', '#DB2777', '#059669'];
 
 export default function CurriculumNetworkGraph({
   selectedCourse,

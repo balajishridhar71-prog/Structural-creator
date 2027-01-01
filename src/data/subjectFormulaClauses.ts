@@ -41,7 +41,7 @@ export const SUBJECT_SPLITUPS: SubjectSplitup[] = [
     semester: 'Semester 3',
     ltpc: '3-0-2-4',
     primaryCodes: ['IS 1608 (Part 1)', 'IS 2062', 'IS 800 (Ref.)'],
-    accentColor: '#0284C7',
+    accentColor: '#2563EB',
     roleSummary:
       'Provides baseline material testing constants, internal force diagrams (AFD, SFD, BMD), elastic bending/shear stresses, and determinate deflections used as inputs to every downstream course.',
     units: [
@@ -273,7 +273,7 @@ export const SUBJECT_SPLITUPS: SubjectSplitup[] = [
     semester: 'Semester 4',
     ltpc: '3-0-0-3',
     primaryCodes: ['IS 800:2007', 'IS 456:2000', 'ASME / IS 2825 (PV)'],
-    accentColor: '#0891B2',
+    accentColor: '#0D9488',
     roleSummary:
       'Introduces strain energy theorems, statically indeterminate beams, Euler/Rankine column stability, pressurized vessels, and 3D ductile/brittle failure criteria.',
     units: [
@@ -500,7 +500,7 @@ export const SUBJECT_SPLITUPS: SubjectSplitup[] = [
     semester: 'Semester 5',
     ltpc: '3-0-0-3',
     primaryCodes: ['IS 875 (Parts 1–3)', 'IS 1893 (Part 1)', 'IS 456 / IS 800 (Load Comb.)'],
-    accentColor: '#4F46E5',
+    accentColor: '#DB2777',
     roleSummary:
       'Scales single-element mechanics to multi-member indeterminate plane trusses, continuous beams, rigid frames, and computer-oriented matrix stiffness/flexibility methods.',
     units: [
@@ -698,7 +698,7 @@ export const SUBJECT_SPLITUPS: SubjectSplitup[] = [
     semester: 'Semester 6',
     ltpc: '3-0-0-3',
     primaryCodes: ['IRC:6-2017', 'IS 875 (Part 3)', 'IS 1893 (Part 1)'],
-    accentColor: '#7C3AED',
+    accentColor: '#9333EA',
     roleSummary:
       'Handles moving-load envelopes via influence lines, curved arch and cable bridge mechanics, and rapid approximate multi-storey frame analysis for wind/seismic sizing.',
     units: [

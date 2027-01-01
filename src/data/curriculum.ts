@@ -97,7 +97,7 @@ export const COURSES: CourseSpec[] = [
     stageColumn: 0,
     stageLabel: 'Fundamentals',
     ltpc: '3-0-2-4',
-    accentColor: '#0284C7',
+    accentColor: '#2563EB',
     summary:
       'Establishes constitutive material behavior, equilibrium of determinate beams and trusses, internal stress distributions, and elastic deflection.',
     equations: [
@@ -188,7 +188,7 @@ export const COURSES: CourseSpec[] = [
     stageColumn: 1,
     stageLabel: 'Advanced Mechanics',
     ltpc: '3-0-0-3',
-    accentColor: '#0891B2',
+    accentColor: '#0D9488',
     summary:
       'Extends mechanics into energy principles, statically indeterminate beams, column stability, pressurized cylinders, and multiaxial failure theories.',
     equations: [
@@ -271,7 +271,7 @@ export const COURSES: CourseSpec[] = [
     stageColumn: 2,
     stageLabel: 'Structural Analysis',
     ltpc: '3-0-0-3',
-    accentColor: '#4F46E5',
+    accentColor: '#DB2777',
     summary:
       'Transitions from single-element mechanics to global multi-member indeterminate systems using classical relaxation and matrix stiffness/flexibility methods.',
     equations: [
@@ -345,7 +345,7 @@ export const COURSES: CourseSpec[] = [
     stageColumn: 2,
     stageLabel: 'Structural Analysis',
     ltpc: '3-0-0-3',
-    accentColor: '#7C3AED',
+    accentColor: '#9333EA',
     summary:
       'Covers moving-load envelopes via influence lines, curved arch and cable bridge mechanics, space trusses, and rapid approximate multi-story frame analysis.',
     equations: [
@@ -580,7 +580,7 @@ export const LEARNING_PATHS: LearningPathSpec[] = [
     id: 'pathA',
     shortLabel: 'Path A · Beams',
     title: 'Beam Behavior & Flexure/Shear Flow',
-    color: '#0284C7',
+    color: '#2563EB',
     sequence: ['CE25301', 'CE25401', 'CE3502', 'CE3602', 'CE25404', 'CE3601'],
     insight:
       'Fundamental bending stress (M/I = σ/y) evolves into indeterminate analysis, moving-load envelopes, concrete cracked-section limit-state design, and steel plastic hinge capacity.',
@@ -593,7 +593,7 @@ export const LEARNING_PATHS: LearningPathSpec[] = [
     id: 'pathB',
     shortLabel: 'Path B · Trusses & Bridges',
     title: 'Truss, Frame & Bridge Flow',
-    color: '#7C3AED',
+    color: '#DB2777',
     sequence: ['CE25301', 'CE3502', 'CE3602', 'CE3601'],
     insight:
       'Moves from 2D method of joints through 3D matrix stiffness analysis and curved arch/cable systems directly into real-world industrial steel roof trusses and gantry girders.',
