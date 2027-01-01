@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    background: linear-gradient(135deg, #fff8eb 0%, #f0f9ff 48%, #f5f3ff 100%);
+    color: #0f172a;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* Illuminated Midnight Observatory drafting grid for the Master Network Graph */
+.observatory-grid {
+  background-color: #0b1120;
+  background-image:
+    radial-gradient(circle at 12% 48%, rgba(0, 166, 251, 0.28), transparent 40%),
+    radial-gradient(circle at 38% 22%, rgba(0, 194, 184, 0.24), transparent 36%),
+    radial-gradient(circle at 62% 28%, rgba(94, 53, 255, 0.30), transparent 38%),
+    radial-gradient(circle at 62% 76%, rgba(217, 70, 239, 0.26), transparent 38%),
+    radial-gradient(circle at 88% 28%, rgba(0, 184, 124, 0.25), transparent 36%),
+    radial-gradient(circle at 88% 76%, rgba(255, 107, 26, 0.26), transparent 36%),
+    linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    32px 32px,
+    32px 32px;
+}
+
+/* Animated rainbow structural prism bar */
+@keyframes prismShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+.prism-bar {
+  background: linear-gradient(
+    90deg,
+    #00a6fb,
+    #00c2b8,
+    #5e35ff,
+    #d946ef,
+    #ff6b1a,
+    #ffb703,
+    #00b87c,
+    #00a6fb
+  );
+  background-size: 200% 100%;
+  animation: prismShift 8s linear infinite;
+}
+
+/* Warm architectural dot-grid for content pages */
+.poster-canvas {
+  background-color: #fffdf7;
+  background-image:
+    radial-gradient(circle at 8% 12%, rgba(255, 183, 3, 0.14), transparent 34%),
+    radial-gradient(circle at 92% 14%, rgba(217, 70, 239, 0.10), transparent 34%),
+    radial-gradient(circle at 85% 88%, rgba(0, 184, 124, 0.12), transparent 36%),
+    radial-gradient(circle at 12% 86%, rgba(0, 166, 251, 0.12), transparent 36%),
+    radial-gradient(rgba(15, 23, 42, 0.09) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    22px 22px;
+}
+
+/* Neo-Swiss tactile hard-edge graphic shadows */
+.neo-card {
+  border: 2px solid #0f172a;
+  box-shadow: 4px 4px 0px #0f172a;
+}
+.neo-card-sm {
+  border: 1.5px solid #0f172a;
+  box-shadow: 2.5px 2.5px 0px #0f172a;
+}
+.neo-btn {
+  border: 2px solid #0f172a;
+  box-shadow: 3px 3px 0px #0f172a;
+  transition: transform 140ms ease, box-shadow 140ms ease;
+}
+.neo-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #0f172a;
+}
+.neo-btn:active:not(:disabled) {
+  transform: translate(1.5px, 1.5px);
+  box-shadow: 1px 1px 0px #0f172a;
+}
+
+/* Custom thin scrollbars */
+.panel-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(94, 53, 255, 0.45) transparent;
+}
+.panel-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.panel-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.panel-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(94, 53, 255, 0.45);
+  border-radius: 9999px;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Bold prism range sliders */
+input[type="range"].eng-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #00a6fb, #5e35ff, #d946ef, #ff6b1a);
+  border: 1px solid #0f172a;
+  outline: none;
+}
+input[type="range"].eng-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #ffb703;
+  border: 2px solid #0f172a;
+  box-shadow: 0 1px 0 #0f172a;
+  cursor: pointer;
+}
+input[type="range"].eng-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #ffb703;
+  border: 2px solid #0f172a;
+  box-shadow: 0 1px 0 #0f172a;
+  cursor: pointer;
+}
+
+@keyframes flowDash {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+.flow-dash {
+  animation: flowDash 1.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-dash,
+  .prism-bar {
+    animation: none;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Structural Engineering Interconnectivity Hub",
+  "description": "Interactive 3D/2D curriculum map linking strength of materials, structural analysis, and IS 456 / IS 800 design codes (CE25301 to CE3601).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
